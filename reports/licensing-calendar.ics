@@ -123,18 +123,6 @@ DESCRIPTION:[GA] Surety bond: Renew $150\,000 surety bond and file the rider
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:1329b319281a8916@mtl-renewal-calendar
-DTSTAMP:20261201T000000Z
-DTSTART;VALUE=DATE:20261201
-SUMMARY:[TX] Unclaimed property: Account A-1008 goes dormant (88.00 USD)\; reach out to the owner first
-DESCRIPTION:Compliance | 3-year dormancy (default\; confirm state rule)
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P14D
-DESCRIPTION:[TX] Unclaimed property: Account A-1008 goes dormant (88.00 USD)\; reach out to the owner first
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:e3fcd7c58d97bf91@mtl-renewal-calendar
 DTSTAMP:20261205T000000Z
 DTSTART;VALUE=DATE:20261205
